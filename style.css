@@ -265,6 +265,102 @@ textarea {
   background-color: #fafafa;
 }
        
+/* Education Section Styles */
+.education {
+  background-color: #fafafa;
+}
+
+.education-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.education-item {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 4rem 5rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.education-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.education-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: #0062b9;
+}
+
+.education-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #003c7e;
+  margin-bottom: 0.8rem;
+}
+
+.education-date {
+  display: inline-block;
+  font-size: 1.6rem;
+  color: #777;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  background-color: #f0f7ff;
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+}
+
+.education-degree {
+  font-size: 1.8rem;
+  color: #222;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.education-degree .education-date {
+  display: inline;
+  background: none;
+  padding: 0;
+  margin-left: 1rem;
+  font-weight: 700;
+  color: #0062b9;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+  .education-item {
+    padding: 3rem 2.5rem;
+  }
+  
+  .education-title {
+    font-size: 2rem;
+  }
+  
+  .education-degree {
+    font-size: 1.6rem;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .education-item {
+    padding: 2.5rem 2rem;
+  }
+  
+  .education-title {
+    font-size: 1.8rem;
+  }
+}
 .experience-list {
   display: flex;
   flex-direction: column;
